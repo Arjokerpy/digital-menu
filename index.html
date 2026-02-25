@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>رستوران سلطنتی | VIP</title>
+  <style>
+    /* تمام استایل‌ها داخلی و بدون نیاز به اینترنت خارج از سایت */
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 0;
+      background-color: #0f172a; /* تم سرمه‌ای درخواستی */
+      color: #f8fafc;
+      font-family: Tahoma, Arial, sans-serif;
+      direction: rtl;
+      overflow-x: hidden;
+    }
+
+    header { text-align: center; padding: 45px 20px; background: #1e293b; }
+    
+    .logo {
+      width: 95px; height: 95px;
+      border-radius: 50%;
+      border: 3px solid #eab308;
+      padding: 5px;
+      object-fit: cover;
+      box-shadow: 0 0 25px rgba(234, 179, 8, 0.2);
+    }
+
+    .main-title {
+      font-size: 2.2rem;
+      color: #eab308;
+      margin: 15px 0 5px 0;
+      font-weight: bold;
+      text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+    }
+
+    /* تیتر وسط خطوط طلایی - اصلاح شده */
+    .divider-box {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 35px 0;
+      width: 100%;
+      padding: 0 20px;
+    }
+    .gold-line {
+      flex: 1;
+      height: 2px;
+      background: linear-gradient(to left, #eab308, transparent);
+    }
+    .gold-line.right {
+      background: linear-gradient(to right, #eab308, transparent);
+    }
+    .section-label {
+      color: #eab308;
+      font-weight: bold;
+      font-size: 1.1rem;
+      padding: 0 15px;
+      white-space: nowrap;
+    }
+
+    /* کارت‌های غذا */
+    .container { max-width: 480px; margin: 0 auto; padding: 0 15px; }
+    
+    .food-card {
+      background: #1e293b;
+      border-radius: 25px;
+      overflow: hidden;
+      margin-bottom: 25px;
+      border: 1px solid rgba(234, 179, 8, 0.15);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+    }
+
+    .food-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .card-content { padding: 20px; }
+    
+    .food-info {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 10px;
+    }
+
+    .food-name { font-size: 1.3rem; font-weight: bold; color: #ffffff; margin: 0; }
+    .price { color: #eab308; font-weight: 800; font-size: 1.1rem; }
+    .desc { font-size: 0.85rem; color: #94a3b8; line-height: 1.6; margin: 0; }
+
+    /* دکمه واتساپ تپنده */
+    .whatsapp-fixed {
+      position: fixed;
+      bottom: 25px; left: 20px;
+      background: #eab308;
+      color: #0f172a;
+      padding: 15px 25px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 900;
+      box-shadow: 0 10px 25px rgba(234, 179, 8, 0.4);
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      animation: bounce 2s infinite;
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0) scale(1); }
+      50% { transform: translateY(-5px) scale(1.03); }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="logo.jpg" alt="Logo" class="logo">
+    <div class="main-title">رستوران سلطنتی</div>
+    <p style="color: #94a3b8; margin: 0; font-size: 0.9rem;">VIP Digital Menu</p>
+  </header>
+
+  <div class="container">
+    <div class="divider-box">
+      <div class="gold-line"></div>
+      <span class="section-label">منوی غذاهای اصلی</span>
+      <div class="gold-line right"></div>
+    </div>
+
+    <div class="food-card">
+      <img src="classic-burger.jpg" alt="برگر">
+      <div class="card-content">
+        <div class="food-info">
+          <h4 class="food-name">برگر مخصوص</h4>
+          <span class="price">۲۶۰,۰۰۰ ت</span>
+        </div>
+        <p class="desc">گوشت خالص ذغالی، پنیر گودا، نان بریوش و سس مخصوص سرآشپز</p>
+      </div>
+    </div>
+
+    <div class="food-card">
+      <img src="pizza.jpg" alt="پیتزا">
+      <div class="card-content">
+        <div class="food-info">
+          <h4 class="food-name">پیتزا ترافل</h4>
+          <span class="price">۳۲۰,۰۰۰ ت</span>
+        </div>
+        <p class="desc">قارچ وحشی، روغن ترافل اصل و پنیر موتزارلا تازه ایتالیایی</p>
+      </div>
+    </div>
+  </div>
+
+  <a href="https://wa.me/989120000000" class="whatsapp-fixed">
+    <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793 0-.853.448-1.273.607-1.446.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86.174.088.275.073.376-.043.101-.116.433-.506.548-.68.116-.173.231-.145.39-.087.159.058 1.011.477 1.184.564.173.087.289.129.332.202.043.073.043.423-.101.827z"/></svg>
+    سفارش سریع
+  </a>
+
+</body>
+</html>
